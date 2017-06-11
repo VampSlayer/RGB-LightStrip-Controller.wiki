@@ -9,7 +9,7 @@ Parts you will need:
 5) 3 MOSFETs - (e.g IRLZ34N) - https://goo.gl/78tcYt
 6) Jumper wires to connect breadboard to Raspberry Pi
 
-![Printed PCB](![Printed PCB](http://imgur.com/fmiQb67))
+![Printed PCB](http://imgur.com/fmiQb67)
 
 Electronics setup
 
